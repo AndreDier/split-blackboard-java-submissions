@@ -141,7 +141,3 @@ jdoe                  1 java,  1 test, other files: data.txt
 Student submissions are education records (FERPA in the US). Don't commit
 downloaded submissions or the generated folders to a repository. The included
 `.gitignore` excludes `gradebook_*/`, `*-split/` and `*.zip` as a safeguard.
-
-## License
-
-MIT
