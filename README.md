@@ -48,7 +48,7 @@ put them ahead of the system tools on your `PATH`.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-account>/split-submissions.git
+git clone https://github.com/AndreDier/split-submissions.git
 cd split-submissions
 chmod +x split-submissions.sh
 ```
