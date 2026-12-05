@@ -1,8 +1,8 @@
 # split-submissions
 
-A small Bash script for TAs and instructors who grade Java assignments submitted
+A small Bash script created with the use of Claude for TAs and instructors who grade Java assignments submitted
 through **Blackboard**. It takes the flat folder you get from Blackboard's
-*Assignment File Download* and gives every student a tidy folder of their own, with
+_Assignment File Download_ and gives every student a tidy folder of their own, with
 their Java code and their unit tests in separate subfolders.
 
 Nothing is compiled or run, and your downloaded folder is never changed.
@@ -92,15 +92,6 @@ jdoe                  1 java,  1 test, other files: data.txt
   `submission-note.txt`.
 - **Re-running** the script rebuilds each student's folder from scratch.
 
-## Running a student's program
-
-```bash
-cd gradebook_Lab7-split/jdoe
-javac -d /tmp/jdoe src/*.java && java -cp /tmp/jdoe Main
-```
-
-Compiling into a separate folder keeps the student's folder free of `.class` files.
-
 ## Limitations
 
 - Written for Blackboard's download naming. Other learning management systems
@@ -118,4 +109,4 @@ downloaded submissions or the generated folders to a repository. The included
 
 ## License
 
-Add a license of your choice (for example MIT) before publishing.
+MIT
