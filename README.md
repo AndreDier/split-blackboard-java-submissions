@@ -59,6 +59,35 @@ The script can be run from anywhere, e.g. on a download in another folder:
 ~/split-blackboard-java-submissions/split-submissions.sh ~/Downloads/gradebook_Lab7
 ```
 
+### Install on your PATH (optional)
+
+To run it as `split-submissions` from any folder, link it into a directory on your
+`PATH`. From inside the cloned folder:
+
+```bash
+mkdir -p ~/.local/bin
+ln -s "$PWD/split-submissions.sh" ~/.local/bin/split-submissions
+```
+
+`~/.local/bin` is already on the `PATH` on most Linux distributions. If
+`split-submissions` isn't found, add it to your shell profile (`~/.bashrc` or `~/.zshrc`)
+and open a new terminal:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+Now you can run it from anywhere:
+
+```bash
+cd ~/Downloads
+split-submissions gradebook_Lab7
+```
+
+Because it is a link, a `git pull` in the cloned folder updates the installed command
+too. To install it for all users instead, link it into `/usr/local/bin` with `sudo`.
+To uninstall, delete the link: `rm ~/.local/bin/split-submissions`.
+
 ## Usage
 
 ```bash
