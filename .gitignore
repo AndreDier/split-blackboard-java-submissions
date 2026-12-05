@@ -1,0 +1,4 @@
+# Output of the script and downloaded submissions
+*-split/
+gradebook_*/
+*.zip
