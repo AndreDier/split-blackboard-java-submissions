@@ -1,4 +1,4 @@
-# split-submissions
+# split-blackboard-java-submissions
 
 A small Bash script created with the use of Claude for TAs and instructors who grade Java assignments submitted
 through **Blackboard**. It takes the flat folder you get from Blackboard's
