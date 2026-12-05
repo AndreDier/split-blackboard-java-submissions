@@ -48,9 +48,15 @@ put them ahead of the system tools on your `PATH`.
 ## Installation
 
 ```bash
-git clone https://github.com/AndreDier/split-submissions.git
-cd split-submissions
+git clone https://github.com/AndreDier/split-blackboard-java-submissions.git
+cd split-blackboard-java-submissions
 chmod +x split-submissions.sh
+```
+
+The script can be run from anywhere, e.g. on a download in another folder:
+
+```bash
+~/split-blackboard-java-submissions/split-submissions.sh ~/Downloads/gradebook_Lab7
 ```
 
 ## Usage
